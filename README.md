@@ -132,8 +132,8 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Default138&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Estatísticas do GitHub"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Default138&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Linguagens mais utilizadas"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=Default138&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Estatísticas do GitHub"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Default138&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Linguagens mais utilizadas"/>
 
 <br/>
 
@@ -141,7 +141,7 @@
 
 </div>
 
-> Os cartões de estatísticas dependem de serviços externos e podem ficar temporariamente indisponíveis por instabilidade ou limite de requisições.
+> Os cartões são gerados pelo [GitHub Stats Extended](https://github.com/stats-organization/github-stats-extended), uma continuação mantida do projeto original. Como qualquer serviço externo, ainda pode apresentar instabilidade.
 
 ---
 
